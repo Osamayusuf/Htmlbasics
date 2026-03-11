@@ -1,0 +1,12 @@
+ol{
+    color: rgb(6, 207, 97);
+
+}
+table{
+    width: 75%;
+    border-collapse: collapse;
+}
+th ,td{
+    border: 2px solid blueviolet;
+    padding: 15px;
+}
